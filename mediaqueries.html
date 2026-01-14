@@ -4,12 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <script src="https://kit.fontawesome.com/5e2d2398b2.js" crossorigin="anonymous"></script>
     <style>
         /*El color para el movil va a ser aquamarine*/
         * {
             box-sizing: border-box;
             margin: 0;
         }
+
         body {
             background-color: aquamarine;
         }
@@ -49,6 +51,28 @@
             font-size: 3em;
         }
 
+        #nuestros-servicios {
+            background-color: white;
+        }
+        .servicio {
+            color: blue;
+            text-align: center;
+            border: 2px solid blue;
+            border-radius: 10px;
+            font-size: 4em;
+            padding: 10px;
+            margin-bottom: 10px;
+            width: 100%;
+        }
+        .servicio:hover {
+            opacity: 0.5;
+        }
+        .titulo {
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 2em;
+            padding: 10px;
+        }
         /*2. Para dispositivos de MAS de 768px el color de fondo es rosa claro*/
         @media (min-width: 768px){
             body {
@@ -75,12 +99,25 @@
             #contenedor-quienes-somos p {
                 width: 45%;
             }
+
+            #contenedor-nuestros-servicios {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-around;
+            }
+            .servicio {
+                width: 45%;
+            }
         }
         
         /*3.Para dispositivos de Mas d 1000px el color de fondo es amarillo*/
          @media (min-width: 1000px){
             body {
                 background-color: yellow;
+            }
+            .servicio {
+                width: 30%;
+                font-size: 2em;
             }
         }
     </style>
@@ -89,11 +126,14 @@
     <header>
         <h1>Talleres Bosco</h1>
     </header>
+
     <nav>
         <a href="#quienes">Quienes Somos</a>
         <a href="#donde-estamos">Donde estamos</a>
         <a href="#nuestros-clientes">Nuestros Clientes</a>
+        <a href="index.html">Bosco Bussines</a>
     </nav>
+
     <section id="quienes-somos">
         <h1 class="titulo">
             Quienes Somos
@@ -103,7 +143,37 @@
             <p>Somos una empresa joven y dinamica Lorem, ipsum dolor sit amet consectetur adipisicing elit. Doloremque reprehenderit ipsum iusto fugit totam omnis odio dolore consequuntur quasi minima, distinctio dicta voluptatem obcaecati vel nobis recusandae commodi amet sapiente?</p>
         </div>
     </section>
+
+    <section id="nuestros-servicios">
+        <h1 class="titulo">Nuestros Servicios</h1>
+        <div id="contenedor-nuestros-servicios">
+            <div class="servicio">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <p>Servicio técnico</p>
+            </div>
+            <div class="servicio">
+                <i class="fa-solid fa-phone"></i>
+                <p>Atención telefónica</p>
+            </div>
+            <div class="servicio">
+                <i class="fa-solid fa-truck"></i>
+                <p>Servivio a domicilio</p>
+            </div>
+            <div class="servicio">
+                <i class="fa-solid fa-car"></i>
+                <p>Vehiculo de sustitución</p>
+            </div>
+            <div class="servicio">
+                <i class="fa-solid fa-circle-info"></i>
+                <p>Información</p>
+            </div>
+            <div class="servicio">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <p>Servicio técnico</p>
+            </div>
+        </div>
+    </section>
+
     <h1>Media Queries</h1>
-    <a href="index.html">Index</a>
 </body>
 </html>
